@@ -1,0 +1,401 @@
+
+:root {
+    /* Color palette */
+    --black: #000000;
+    --white: #FFFFFF;
+    --blue: #021639;
+    --orange: #F57333;
+    --background-grey: #cfcaca;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.site-container {
+    max-width: 1900px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-grey);
+    align-self: center;
+    justify-self: center;
+}
+
+.site-header, .site-footer {
+    background: var(--blue);
+    padding: 20px;
+    text-align: center;
+    color: var(--white);
+}
+
+.site-header, .navbar-custom {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures the header stays above other content */
+    width: 100%;
+}
+
+.site-main {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: white;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--background-grey);
+    color: var(--white);
+}
+
+
+
+.navbar-toggler-icons {color:var(--orange);}
+
+.navbar-custom {
+    background-color: var(--blue);
+    border-bottom: 3px solid var(--orange);
+}
+
+.navbar-brand, .nav-link, .dropdown-item, .site-footer a {
+    color: var(--white);
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-brand:hover, .nav-link:hover, .dropdown-item:hover, .site-footer a:hover {
+    color: var(--orange);
+}
+
+.nav-item i {
+    margin-right: 8px;
+}
+
+.dropdown-menu {
+    background-color: var(--blue);
+    border: none;
+}
+
+.logo-resize {
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+    margin-left: -10%;
+    margin-top: -10%;
+    max-height: 80px;
+}
+
+.site-footer {
+    border-top: 3px solid var(--orange); /* Orange border on top of footer */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+    color:white !important;
+}
+
+.footer-column {
+    flex: 1;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--orange); /* Orange horizontal rule */
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .footer-column {
+        margin-bottom: 20px;
+    }
+}
+
+
+.modal {color:black;}
+
+#cookieConsentContainer {
+    display: none; /* Start with none, let JS show it */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 10px;
+    z-index: 1050; /* High z-index to make it appear above other content */
+}
+
+#cookieConsentButton {
+    color: var(--white);
+    background-color: var(--orange);
+    border: none; /* Ensure no border issues */
+    cursor: pointer;
+}
+
+#cookieConsentButton:hover {
+    background-color: var(--blue);
+}
+
+    
+
+
+    :root {
+        --light-grey-bg: #f8f9fa;
+        --white: #ffffff;
+        --blue-accent: #021639;
+        --blue-deep: #021639;
+        --primary-blue: #021639;
+        --orange-accent: #F57333;
+        --mid-grey: #666;
+        --dark-blue-title: #170858;
+    }
+
+    .business-page {
+        background-color: #f8f9fa;
+    }
+
+
+
+    .business-intro-section {
+        background: linear-gradient(to bottom, #021639 99%, #f8f9fa 100%);
+        color: #ffffff;
+        padding: 40px 0 10vh;
+        /* Adjust padding as needed */
+        position: relative;
+        overflow: hidden;
+        /* Ensures elements outside the container do not affect the layout */
+    }
+
+    .curve-container {
+        position: absolute;
+        bottom: -5vh;
+        left: 0;
+        width: 100%;
+        height: 15vh;
+        /* Height of the curve scales with the viewport height */
+        background: #f8f9fa;
+        border-top: 2px solid #F57333;
+        /* Matches the page background color */
+        border-radius: 50% / 10%;
+        /* Creates the inverted U-shape */
+        transform: scaleY(-1);
+        /* Inverts the curve */
+        z-index: 2;
+        /* Ensures the curve is above the section background */
+        border: none;
+        /* Add this line if not already included */
+    }
+
+    .image-container img {
+        border-radius: 10px;
+
+        max-width: 100%;
+        height: auto;
+    }
+
+    @media (max-width: 768px) {
+        .curve-container {
+            height: 15vh;
+            /* Slightly larger curve for smaller devices */
+        }
+    }
+
+
+
+
+
+
+    .business-intro-section h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: #ffffff;
+
+        font-family: 'Tenor Sans', sans-serif;
+        border-bottom: 3px solid #F57333;
+        /* Underline color */
+    }
+
+    .business-intro-section p {
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+        font-family: 'Lato', sans-serif;
+        line-height: 1.6;
+    }
+
+    .intro-list {
+        list-style: none;
+        padding-left: 0;
+        font-size: 1.1rem;
+        font-family: 'Lato', sans-serif;
+    }
+
+    .intro-list li {
+        margin-bottom: 10px;
+        padding-left: 20px;
+        position: relative;
+    }
+
+    .image-container {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .image-container img {
+        border-radius: 10px;
+
+        max-width: 100%;
+        height: auto;
+    }
+
+
+
+    .text-center {
+        text-align: center;
+    }
+
+    .bg-light {
+        background-color: var(--light-grey-bg) !important;
+    }
+
+
+
+    .shadow-lg {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+
+    .orange-border {
+        border-top: 3px solid #F57333;
+        width: 50%;
+        margin: 0 auto;
+    }
+
+
+    .personal-training-card {
+        background-color: #F4F4F9;
+        color: black;
+        padding: 5px;
+
+    }
+
+    .card {
+        background-color: #fff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        border-top: 5px solid #021639;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .btn.btn-primary,
+    .btn-dark {
+        background: #021639;
+        border: none;
+    }
+
+    .services-list ul {
+        padding: 0;
+    }
+
+    .services-list li {
+        list-style-type: none;
+        margin-bottom: 10px;
+    }
+
+
+    .text-black {
+        color: black;
+    }
+
+    .card-title.gradient-text {
+        color: black;
+    }
+
+    .card {
+        background-color: #fff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        border-radius: 5px;
+        border-top: 5px solid #F57333;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .btn.btn-primary,
+    .btn-dark {
+        background: linear-gradient(to right, #021639, #F57333);
+        border: none;
+    }
+
+    .rt-feature-title {
+        font-size: 1.25rem;
+        color: black;
+    }
+
+    .rt-feature-description {
+        color: black;
+    }
+
+    .rt-feature-divider {
+        border-top: 2px solid #F57333;
+        width: 50%;
+        margin: 0 auto;
+    }
+
+    .rt-section-title {
+        font-size: 1.5rem;
+        color: black;
+    }
+
+    .rt-section-divider {
+        border-top: 3px solid #F57333;
+        width: 50%;
+        margin: 0 auto;
+    }
+
+    .rt-icon {
+        color: #F57333;
+    }
+
+    .rt-feature-list {
+        list-style-type: none;
+        padding: 0;
+    }
+
+    .rt-feature-list li {
+        margin-bottom: 10px;
+    }
+
+
+    #sports-massage {
+        color: black;
+    }
+
+    .image-container1 {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.full-height-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+

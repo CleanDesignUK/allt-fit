@@ -1,0 +1,384 @@
+
+:root {
+    /* Color palette */
+    --black: #000000;
+    --white: #FFFFFF;
+    --blue: #021639;
+    --orange: #F57333;
+    --background-grey: #cfcaca;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.site-container {
+    max-width: 1900px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-grey);
+    align-self: center;
+    justify-self: center;
+}
+
+.site-header, .site-footer {
+    background: var(--blue);
+    padding: 20px;
+    text-align: center;
+    color: var(--white);
+}
+
+.site-header, .navbar-custom {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures the header stays above other content */
+    width: 100%;
+}
+
+.site-main {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: white;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--background-grey);
+    color: var(--white);
+}
+
+
+
+.navbar-toggler-icons {color:var(--orange);}
+
+.navbar-custom {
+    background-color: var(--blue);
+    border-bottom: 3px solid var(--orange);
+}
+
+.navbar-brand, .nav-link, .dropdown-item, .site-footer a {
+    color: var(--white);
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-brand:hover, .nav-link:hover, .dropdown-item:hover, .site-footer a:hover {
+    color: var(--orange);
+}
+
+.nav-item i {
+    margin-right: 8px;
+}
+
+.dropdown-menu {
+    background-color: var(--blue);
+    border: none;
+}
+
+.logo-resize {
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+    margin-left: -10%;
+    margin-top: -10%;
+    max-height: 80px;
+}
+
+.site-footer {
+    border-top: 3px solid var(--orange); /* Orange border on top of footer */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+    color:white !important;
+}
+
+.footer-column {
+    flex: 1;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--orange); /* Orange horizontal rule */
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .footer-column {
+        margin-bottom: 20px;
+    }
+}
+
+
+.modal {color:black;}
+
+#cookieConsentContainer {
+    display: none; /* Start with none, let JS show it */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 10px;
+    z-index: 1050; /* High z-index to make it appear above other content */
+}
+
+#cookieConsentButton {
+    color: var(--white);
+    background-color: var(--orange);
+    border: none; /* Ensure no border issues */
+    cursor: pointer;
+}
+
+#cookieConsentButton:hover {
+    background-color: var(--blue);
+}
+
+    
+
+
+	body {
+		font-family: Arial, sans-serif;
+		background-color: #f4f4f4;
+		color: #333;
+		margin: 0;
+		padding: 0;
+	}
+
+	.bg-dark {
+		background-color: #333;
+		color: white;
+	}
+
+	.container {
+		max-width: 1200px;
+	}
+
+	.bg-light {
+		background-color: #f8f9fa;
+		color: #333;
+	}
+
+	.profile-img {
+		width: 220px;
+		height: 220px;
+		border-radius: 50%;
+		/* Orange border */
+		margin-bottom: 20px;
+	}
+
+	h1,
+	h2 {
+		color: #F57333;
+		/* Orange headers */
+		font-weight: bold;
+	}
+
+	.text-primary {
+		color: #F57333 !important;
+		/* Dark blue text */
+	}
+
+	p {
+		font-size: 18px;
+		line-height: 1.6;
+	}
+
+	.section-title {
+		font-size: 2em;
+		margin-bottom: 20px;
+		text-align: center;
+	}
+
+	section {
+		padding: 40px 20px;
+	}
+
+	.custom-btn {
+		background-color: #F57333;
+		color: white;
+		border-radius: 0.25rem;
+		padding: 10px 20px;
+		font-size: 16px;
+		transition: background-color 0.3s ease;
+	}
+
+	.custom-btn:hover {
+		background-color: #cc3700;
+	}
+
+	#intro-section {
+		max-width: 1100px;
+	}
+
+	/* Responsive design for smaller screens */
+	@media (max-width: 700px) {
+		.profile-img {
+			width: 150px;
+			height: 150px;
+		}
+
+
+
+		h1,
+		h2 {
+			font-size: 1.5em;
+		}
+
+		p {
+			font-size: 16px;
+		}
+	}
+
+	@media (min-width: 1024px) {
+		.profile-img {
+			width: 300px;
+			height: 300px;
+		}
+	}
+
+	.accordion-button::after {
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4.5 6l4 4 4-4'/%3E%3C/svg%3E");
+	}
+
+	section {
+		margin-bottom: 50px;
+	}
+
+	/* Qualifications Section Styles */
+	#qualifications {
+		
+		padding: 3rem 0;
+		color: black;
+	}
+
+	.qualification-item {
+		margin-bottom: 1rem;
+	}
+
+	.qualification-logo {
+		width: 100%;
+		/* Ensures the image is responsive and fits the container */
+		max-width: 150px;
+		/* Limits the size of the logo */
+		height: auto;
+		/* Maintains aspect ratio */
+		margin: 0 auto;
+		/* Centers the image in its column */
+	}
+
+	/* Media Queries for responsiveness */
+	@media (max-width: 768px) {
+		.qualification-item {
+			margin-bottom: 2rem;
+		}
+	}
+
+	#skills {
+		color: black;
+	}
+
+	/* Experience Section Styles */
+	#experience {
+		
+		padding: 40px 0;
+		max-width: 1000px;
+	}
+
+	.section-title {
+		font-size: 24px;
+		margin-bottom: 20px;
+	}
+
+	.accordion-item {
+		border-bottom: 1px solid #ccc;
+	}
+
+	.accordion-button {
+		background-color: #021639;
+		color: white;
+	}
+
+	.accordion-button:not(.collapsed) {
+		background-color: #f57333;
+		color: white;
+	}
+
+	.accordion-button:focus {
+		box-shadow: none;
+	}
+
+	.accordion-body {
+		font-size: 16px;
+		color: #666;
+	}
+
+	.hobbies-section {
+	
+		padding: 50px 10px;
+	}
+
+	.hobby-card {
+		background-color: white;
+		padding: 20px;
+		box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+		border-radius: 15px;
+		transition: transform 0.3s ease-in-out;
+	}
+
+	.hobby-card:hover {
+		transform: translateY(-10px);
+	}
+
+	.hobby-image-container {
+
+
+		border-radius: 15px;
+		margin-bottom: 20px;
+		overflow: hidden;
+	}
+
+	.hobby-image {
+		width: 100%;
+		height: auto;
+		border-radius: 10px;
+	}
+
+	.hobby-description {
+		font-size: 1.1rem;
+		line-height: 1.6;
+		color: #666;
+		margin-top: 10px;
+	}
+
+	@media (max-width: 768px) {
+		.hobby-card {
+			margin-bottom: 30px;
+		}
+
+		.section-title {
+			font-size: 2rem;
+		}
+
+		.hobby-description {
+			font-size: 1rem;
+		}
+	}
+#philosophy {max-width: 900px;}
+	.text-color-blue {
+		color: #021639;
+	}

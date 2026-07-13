@@ -1,0 +1,278 @@
+
+:root {
+    /* Color palette */
+    --black: #000000;
+    --white: #FFFFFF;
+    --blue: #021639;
+    --orange: #F57333;
+    --background-grey: #cfcaca;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.site-container {
+    max-width: 1900px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-grey);
+    align-self: center;
+    justify-self: center;
+}
+
+.site-header, .site-footer {
+    background: var(--blue);
+    padding: 20px;
+    text-align: center;
+    color: var(--white);
+}
+
+.site-header, .navbar-custom {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensures the header stays above other content */
+    width: 100%;
+}
+
+.site-main {
+    flex-grow: 1;
+    overflow-y: auto;
+    background-color: white;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--background-grey);
+    color: var(--white);
+}
+
+
+
+.navbar-toggler-icons {color:var(--orange);}
+
+.navbar-custom {
+    background-color: var(--blue);
+    border-bottom: 3px solid var(--orange);
+}
+
+.navbar-brand, .nav-link, .dropdown-item, .site-footer a {
+    color: var(--white);
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-brand:hover, .nav-link:hover, .dropdown-item:hover, .site-footer a:hover {
+    color: var(--orange);
+}
+
+.nav-item i {
+    margin-right: 8px;
+}
+
+.dropdown-menu {
+    background-color: var(--blue);
+    border: none;
+}
+
+.logo-resize {
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+    margin-left: -10%;
+    margin-top: -10%;
+    max-height: 80px;
+}
+
+.site-footer {
+    border-top: 3px solid var(--orange); /* Orange border on top of footer */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+    color:white !important;
+}
+
+.footer-column {
+    flex: 1;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: var(--orange); /* Orange horizontal rule */
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .footer-column {
+        margin-bottom: 20px;
+    }
+}
+
+
+.modal {color:black;}
+
+#cookieConsentContainer {
+    display: none; /* Start with none, let JS show it */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 10px;
+    z-index: 1050; /* High z-index to make it appear above other content */
+}
+
+#cookieConsentButton {
+    color: var(--white);
+    background-color: var(--orange);
+    border: none; /* Ensure no border issues */
+    cursor: pointer;
+}
+
+#cookieConsentButton:hover {
+    background-color: var(--blue);
+}
+
+    
+
+
+    :root {
+        --light-grey: #f4f4f4;
+        /* Light grey used as body background */
+        --dark-grey: #333;
+        /* Dark grey text on body */
+        --blue: #021639;
+        /* Deep blue from earlier designs */
+        --orange: #F57333;
+        /* Vibrant orange, used for accents */
+        --soft-grey: #f9f9f9;
+        /* Soft grey background for sections */
+        --mid-grey: #666;
+        /* Mid-tone grey for less prominent text */
+        --accent-grey: #f8f9fa;
+        /* Light grey used specifically in this section */
+        --deep-blue: #0c4888;
+        /* Deeper blue for hover states */
+    }
+
+    .contact-section {
+        padding: 40px;
+        background-color: var(--accent-grey);
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        max-width: 900px;
+    }
+
+    .contact-section h4,
+    h2,
+    .contact-section h5 {
+        color: var(--blue);
+        margin-top: 20px;
+    }
+
+    .contact-section p {
+        color: var(--mid-grey);
+        line-height: 1.6;
+    }
+
+    .contact-section .icon,
+    .accent-orange {
+        font-size: 50px;
+        margin-bottom: 20px;
+        color: var(--orange);
+    }
+
+    .btn-copy,
+    .btn-primary {
+        background-color: var(--blue);
+        border: none;
+        color: var(--white);
+        padding: 10px 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        margin-top: 10px;
+        display: inline-block;
+    }
+
+    .btn-copy:hover,
+    .btn-primary:hover {
+        background-color: var(--deep-blue);
+    }
+
+    .community-links a {
+        color: var(--blue);
+        margin-right: 15px;
+        font-size: 30px;
+    }
+
+    .community-links a:hover {
+        color: var(--deep-blue);
+    }
+
+    .accent-blue {
+        color: var(--blue);
+    }
+
+    .contact-form {
+        max-width: 900px;
+    }
+
+    .contact-form form {
+        background: var(--white);
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        border-top: 5px solid var(--orange);
+    }
+
+    .accordion-button:not(.collapsed) {
+        color: var(--blue);
+        background-color: var(--accent-grey);
+    }
+
+    .accordion-item {
+        border-bottom: 1px solid #e3e6f0;
+    }
+
+    .text-secondary {
+        color: #6c757d;
+    }
+
+    .question-container {
+        max-width: 900px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        background-color: white;
+        border-top: 5px solid var(--orange);
+    }
+
+    .footer-container {
+        color: white !important;
+    }
+
+    .site-main {
+        background: #d3d3d3;
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+        /* Ensures text is readable */
+
+        margin: 0;
+        padding: 0;
+    }
+
+    .contact-section {border-top: 5px solid var(--orange);}
