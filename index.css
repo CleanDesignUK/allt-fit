@@ -627,3 +627,259 @@ p {
         margin: 8px auto 0;
     }
 }
+
+/* =========================================
+   NAVBAR WHATSAPP CTA
+========================================= */
+
+.navbar-custom .navbar-nav {
+    align-items: center;
+}
+
+.nav-cta-item {
+    margin-left: 16px;
+}
+
+.navbar-whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--orange);
+    color: var(--blue);
+    padding: 12px 22px;
+    border: 2px solid var(--orange);
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.navbar-whatsapp-btn i {
+    font-size: 19px;
+    margin-right: 0;
+}
+
+.navbar-whatsapp-btn:hover {
+    background-color: transparent;
+    color: var(--white);
+    border-color: var(--orange);
+}
+
+
+/* =========================================
+   FOOTER CONTACT INFORMATION
+========================================= */
+
+.footer-contact {
+    margin-bottom: 12px;
+}
+
+.footer-contact a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--white);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact i {
+    color: var(--orange);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.footer-contact a:hover {
+    color: var(--orange);
+}
+
+.footer-section-titles {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.footer-credit {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-credit p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-credit a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-credit a:hover {
+    color: var(--orange);
+}
+
+
+/* =========================================
+   FLOATING WHATSAPP BUTTON
+========================================= */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1040;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: var(--blue);
+    color: var(--white);
+
+    padding: 13px 22px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+
+    text-decoration: none;
+    box-shadow: 0 5px 24px rgba(0, 0, 0, 0.22);
+    transition: all 0.25s ease;
+}
+
+.floating-whatsapp > i {
+    font-size: 30px;
+    line-height: 1;
+}
+
+.floating-whatsapp-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.floating-whatsapp-text strong {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.floating-whatsapp-text small {
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+.floating-whatsapp:hover {
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: var(--blue);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+}
+
+.navbar-whatsapp-btn:focus-visible,
+.floating-whatsapp:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 4px;
+}
+
+
+/* Hide floating button while cookie banner is displayed */
+
+body:has(#cookieConsentContainer[style*="display: block"])
+.floating-whatsapp {
+    visibility: hidden;
+}
+
+
+/* =========================================
+   TABLET AND MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 991.98px) {
+
+    .navbar-custom .navbar-nav {
+        align-items: stretch;
+    }
+
+    .nav-cta-item {
+        margin-left: 0;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .navbar-whatsapp-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    .floating-whatsapp {
+        right: 15px;
+        bottom: 15px;
+        padding: 11px 17px;
+        gap: 9px;
+    }
+
+    .floating-whatsapp > i {
+        font-size: 26px;
+    }
+
+    .floating-whatsapp-text strong {
+        font-size: 14px;
+    }
+
+    .floating-whatsapp-text small {
+        font-size: 11px;
+    }
+
+    .footer-contact a {
+        font-size: 14px;
+    }
+
+    .site-footer {
+        padding-bottom: 100px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .navbar-whatsapp-btn,
+    .floating-whatsapp {
+        transition: none;
+    }
+
+    .floating-whatsapp:hover {
+        transform: none;
+    }
+}
+
+/* Mobile floating WhatsApp icon */
+@media (max-width: 767.98px) {
+    .floating-whatsapp {
+        width: 58px;
+        height: 58px;
+        padding: 0;
+        bottom: 20px;
+        right: 20px;
+        border-radius: 50%;
+        gap: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .floating-whatsapp-text {
+        display: none;
+    }
+
+    .floating-whatsapp > i {
+        font-size: 30px;
+        line-height: 1;
+    }
+}
