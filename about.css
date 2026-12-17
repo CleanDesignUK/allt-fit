@@ -731,3 +731,33 @@ section {
         margin: 8px auto 0;
     }
 }
+
+/* Remove shadows from Meet Our Trainer section */
+#intro-section,
+#intro-section h1,
+#intro-section p,
+#intro-section .profile-img {
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+/* Restore normal paragraph styling */
+#intro-section p {
+    color: #333;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Mobile typography */
+@media (max-width: 767.98px) {
+    #intro-section p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    #intro-section p {
+        font-size: 15px;
+    }
+}
